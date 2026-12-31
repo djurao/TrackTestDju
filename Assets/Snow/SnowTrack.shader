@@ -29,14 +29,16 @@ Shader "Skiing/Snow Track (Mobile)"
         _DetailStrength ("Grain Strength", Range(0, 2)) = 0.7
         _PowderAmount ("Loose Powder On Race Snow", Range(0, 1)) = 0
 
-        [Header(Groomed Lines)]
+        [Header(Race Snow)]
         _GroomAcross ("Tiles Across Piste", Float) = 48
         _GroomAlong ("Tiles Per V Unit", Float) = 26
-        _GroomStrength ("Line Strength", Range(0, 2)) = 0.8
+        _GroomStrength ("Line Strength", Range(0, 2)) = 0.22
+        _RaceGrain ("Race Snow Grain", Range(0, 1)) = 0.06
+        _RaceSheen ("Race Snow Sheen", Range(0, 1)) = 0.28
 
         [Header(Ice)]
         _MaskSize ("Patch Tile Size (m)", Range(20, 400)) = 130
-        _IceAmount ("Ice Amount", Range(0, 1)) = 0.22
+        _IceAmount ("Ice Amount", Range(0, 1)) = 0.32
         _IceSteep ("Extra Ice On Steeps", Range(0, 1)) = 0.3
         _IceGloss ("Ice Gloss", Range(0, 2)) = 0.8
 

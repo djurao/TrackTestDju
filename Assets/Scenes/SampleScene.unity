@@ -496,6 +496,2516 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 414ddfb708c6a4947a59cd020506f5d7, type: 3}
+--- !u!1 &1900000000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1900000001}
+  m_Layer: 0
+  m_Name: Race Course
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1900000001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1900000021}
+  - {fileID: 1900000031}
+  - {fileID: 1900000041}
+  - {fileID: 1900000051}
+  - {fileID: 1900000061}
+  - {fileID: 1900000071}
+  - {fileID: 1900000081}
+  - {fileID: 1900000091}
+  - {fileID: 1900000101}
+  - {fileID: 1900000111}
+  - {fileID: 1900000121}
+  - {fileID: 1900000131}
+  - {fileID: 1900000141}
+  - {fileID: 1900000151}
+  - {fileID: 1900000161}
+  - {fileID: 1900000171}
+  - {fileID: 1900000181}
+  - {fileID: 1900000191}
+  - {fileID: 1900000201}
+  - {fileID: 1900000211}
+  - {fileID: 1900000221}
+  - {fileID: 1900000231}
+  - {fileID: 1900000241}
+  - {fileID: 1900000251}
+  - {fileID: 1900000261}
+  - {fileID: 1900000271}
+  - {fileID: 1900000281}
+  - {fileID: 1900000291}
+  - {fileID: 1900000301}
+  - {fileID: 1900000311}
+  - {fileID: 1900000321}
+  - {fileID: 1900000331}
+  - {fileID: 1900000341}
+  - {fileID: 1900000351}
+  - {fileID: 1900000361}
+  - {fileID: 1900000371}
+  - {fileID: 1900000381}
+  - {fileID: 1900000391}
+  - {fileID: 1900000401}
+  - {fileID: 1900000411}
+  - {fileID: 1900000421}
+  - {fileID: 1900000431}
+  - {fileID: 1900000441}
+  - {fileID: 1900000451}
+  - {fileID: 1900009001}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1900000020
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -629.683
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 436.627
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -152.976
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9328319
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0082535
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.3595804
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0214114
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 01 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000021 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000020}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000030
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -603.241
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 429.207
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -124.594
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9275051
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0071670
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.3733174
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0178064
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 02 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000031 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000030}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000040
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -575.226
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 421.827
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -97.757
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9185585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0023286
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.3952412
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0054118
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 03 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000041 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000040}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000050
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -548.294
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 417.205
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -69.663
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9322056
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0004654
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.3619268
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0011987
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 04 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000051 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000050}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000060
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -521.301
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 409.623
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -41.660
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9689247
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0104569
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.2436097
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0415909
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 05 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000061 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000060}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000070
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -515.203
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 402.536
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -7.681
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9231821
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0007074
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.3843586
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0016992
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 06 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000071 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000070}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000080
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -480.419
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 391.932
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.758
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9110111
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0005440
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.4123798
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0012018
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 07 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000081 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000080}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000090
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -470.141
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 379.665
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 34.134
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8967844
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0074831
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.4421440
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0151778
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 08 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000091 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000090}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000100
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -436.185
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 367.363
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 38.255
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8921448
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0012954
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.4517405
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0025582
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 09 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000101 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000100}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000110
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -422.268
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 357.927
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 70.422
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8726417
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0055529
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.4882286
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0099251
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 10 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000111 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000110}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000120
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -387.142
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 349.441
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 66.537
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8217445
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0084241
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.5696642
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0121518
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 11 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000121 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000120}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000130
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -363.729
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 341.843
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 93.260
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7807479
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0057702
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6247779
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0072107
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 12 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000131 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000130}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000140
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -331.294
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 334.682
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 79.940
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7727066
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0136512
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6343987
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0166274
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 13 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000141 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000140}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000150
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -305.303
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 327.237
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 104.225
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7676461
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0124156
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6405809
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0148783
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 14 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000151 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000150}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000160
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -271.934
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 317.564
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 90.628
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7757819
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0237866
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6298717
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0292968
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 15 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000161 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000160}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000170
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -246.477
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 307.258
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 117.398
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7710015
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0140415
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6364512
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0170099
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 16 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000171 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000180
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -213.526
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 299.110
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 106.085
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8010236
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0120063
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.5982965
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0160745
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 17 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000181 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000180}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000190
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -188.800
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 289.792
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 133.900
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7856836
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0036860
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6185999
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0046815
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 18 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000191 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000190}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000200
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -155.965
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 278.471
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 123.216
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7896312
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0094937
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6133866
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0122215
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 19 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000201 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000200}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000210
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -129.545
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 266.923
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 148.379
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7522549
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0140901
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6585248
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0160956
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 20 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000211 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000210}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000220
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -98.390
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 255.979
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 135.709
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7625003
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0095539
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6468192
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0112626
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 21 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000221 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000220}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000230
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -72.044
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 247.138
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 157.344
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8173770
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0321902
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.5733697
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0458893
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 22 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000231 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000230}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000240
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -19.791
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 227.518
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 135.079
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6587831
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0289105
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7513498
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0253487
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 23 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000241 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000240}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000250
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 13.006
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 212.985
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 150.386
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6563640
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0399949
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7525756
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0348819
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 24 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000251 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000250}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000260
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 40.323
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 200.978
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 127.251
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6683367
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0365133
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7422344
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0328780
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 25 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000261 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000260}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000270
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 72.052
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 187.107
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 141.574
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6370429
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0358071
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7694253
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0296464
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 26 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000271 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000270}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000280
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 98.506
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 177.004
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 117.300
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6371221
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0210741
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7702775
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0174311
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 27 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000281 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000280}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000290
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 131.701
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 167.108
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 130.036
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6338385
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0124668
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7732975
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0102185
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 28 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000291 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000290}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000300
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 158.478
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 157.182
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 106.708
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6510904
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0057845
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7589619
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0049623
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 29 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000301 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000300}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000310
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 191.044
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 147.557
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 119.743
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6254681
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0023824
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7802437
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0019098
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 30 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000311 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000310}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000320
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 216.059
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 135.931
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 94.544
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6163858
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0012259
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7874428
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0009596
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 31 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000321 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000320}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000330
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 249.895
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 122.223
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 104.652
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6061287
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0130908
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7951962
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0099783
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 32 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000331 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000330}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000340
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 274.241
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 106.135
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 78.255
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6098174
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0020199
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7925379
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0015542
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 33 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000341 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000340}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000350
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 307.430
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 88.366
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 88.015
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6077573
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0090648
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7940408
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0069382
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 34 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000351 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000350}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000360
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 331.014
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 73.936
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 60.807
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5770753
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0198260
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.8163300
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0140153
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 35 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000361 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000360}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000370
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 365.270
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 62.982
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 68.949
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5826766
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0027667
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.8126970
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0019836
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 36 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000371 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000370}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000380
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 388.757
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 52.568
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 41.802
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6067898
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0061818
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7948243
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0047194
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 37 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000381 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000380}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000390
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 421.445
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 45.754
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 51.758
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6297987
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0264586
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7760106
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0214734
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 38 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000391 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000390}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000400
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 452.136
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 39.353
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 24.768
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6161016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0026220
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7876597
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0020509
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 39 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000401 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000400}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000410
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 490.162
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 33.503
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 35.068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6530197
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0011696
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7573393
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0010085
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 40 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000411 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000410}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000420
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 526.735
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 23.944
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.257
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5785141
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0161164
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.8154330
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0114339
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 41 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000421 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000420}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000430
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 561.668
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.716
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 7.182
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6402754
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0023548
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7681393
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0019628
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 42 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000431 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000430}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000440
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 596.682
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.638
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.927
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6351552
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0021688
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7723794
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0017835
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0579ca8dae665488a3478e9c2fa1bda3, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 43 Red
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000441 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000440}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900000450
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 632.203
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.212
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.131
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6345131
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0011293
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7729107
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0009271
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 74fc77d329d85f728a28e77bdf07f8d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+      propertyPath: m_Name
+      value: Gate 44 Blue
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+--- !u!4 &1900000451 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d7930e8c94b532c9fa258062e5f5fc1, type: 3}
+  m_PrefabInstance: {fileID: 1900000450}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1900009000
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1900000001}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -44.440
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 227.820
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 88.650
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1.0000000
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0000000
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.0000000
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0000000
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5a31fe05983a5589b9773016dafb1a97, type: 2}
+    - target: {fileID: 919132149155446097, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+      propertyPath: m_Name
+      value: Ski Trails
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+--- !u!4 &1900009001 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 34496b4f8c72588f9466c7f4147fb3ab, type: 3}
+  m_PrefabInstance: {fileID: 1900009000}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -504,3 +3014,4 @@ SceneRoots:
   - {fileID: 410087041}
   - {fileID: 832575519}
   - {fileID: 1795714561}
+  - {fileID: 1900000001}

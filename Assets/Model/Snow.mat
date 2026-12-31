@@ -135,8 +135,8 @@ Material:
     - _GlossyReflections: 0
     - _GroomAcross: 48
     - _GroomAlong: 26
-    - _GroomStrength: 0.8
-    - _IceAmount: 0.22
+    - _GroomStrength: 0.22
+    - _IceAmount: 0.32
     - _IceGloss: 0.8
     - _IceSteep: 0.3
     - _MaskSize: 130
@@ -144,6 +144,8 @@ Material:
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _PowderAmount: 0
+    - _RaceGrain: 0.06
+    - _RaceSheen: 0.28
     - _QueueOffset: 0
     - _RaceWidth: 0.6
     - _ReceiveFog: 1
