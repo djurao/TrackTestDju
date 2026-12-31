@@ -59,6 +59,26 @@ public class SkierController : MonoBehaviour
         get { return motion != null ? motion.Forward : transform.forward; }
     }
 
+    /// <summary>0 = skis carve cleanly, 1 = sliding fully sideways.</summary>
+    public float Slide
+    {
+        get { return motion != null && motion.grounded ? motion.slide : 0f; }
+    }
+
+    /// <summary>-1 turning left .. 1 turning right.</summary>
+    public float Steer
+    {
+        get { return motion != null ? motion.steer : 0f; }
+    }
+
+    public bool Grounded
+    {
+        get { return motion != null && motion.grounded; }
+    }
+
+    /// <summary>0..1, how hard the skier brakes.</summary>
+    public float Braking { get; private set; }
+
     void Start()
     {
         motion = new SkierMotion(FindSnow, FindObstacle);
@@ -93,6 +113,7 @@ public class SkierController : MonoBehaviour
             }
         }
         if (brake > 0f) tuck = 0f;
+        Braking = brake;
 
         float time = Mathf.Min(Time.deltaTime, 0.1f);
         int steps = Mathf.Max(1, Mathf.CeilToInt(time / MaxStep));
