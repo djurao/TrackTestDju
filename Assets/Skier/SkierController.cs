@@ -59,6 +59,9 @@ public class SkierController : MonoBehaviour
         get { return motion != null ? motion.Forward : transform.forward; }
     }
 
+    /// <summary>Raised when the skier goes back to the start.</summary>
+    public event System.Action Restarted;
+
     /// <summary>0 = skis carve cleanly, 1 = sliding fully sideways.</summary>
     public float Slide
     {
@@ -94,6 +97,15 @@ public class SkierController : MonoBehaviour
         smoothNormal = motion.normal;
         crouch = lean = leftHeight = rightHeight = 0f;
         Pose(1f);
+        if (Restarted != null)
+            Restarted();
+    }
+
+    /// <summary>For brushing against something, such as a flag.</summary>
+    /// <param name="part">0..1 of the current speed.</param>
+    public void LoseSpeed(float part)
+    {
+        motion.velocity *= 1f - Mathf.Clamp01(part);
     }
 
     void Update()

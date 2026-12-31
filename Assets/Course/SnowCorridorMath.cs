@@ -87,7 +87,7 @@ public static class SnowCorridorMath
         return Mathf.Min(weights.x, Mathf.Min(weights.y, weights.z)) > -0.001f;
     }
 
-    static Vector2 ToTrackUV(Vector3[] vertices, int[] triangles, Vector2[] uvs, Vector3 point)
+    public static Vector2 ToTrackUV(Vector3[] vertices, int[] triangles, Vector2[] uvs, Vector3 point)
     {
         // Off the track the closest triangle is simply continued, so U runs past 0 or 1: no deep snow on that side.
         int triangle;

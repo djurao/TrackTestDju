@@ -6,7 +6,7 @@ public static class SkierSprayMath
     /// <summary>0..1, from the way the skis move over the snow.</summary>
     public static float Amount(float speed, float slide, float steer, float deepSnow, float braking)
     {
-        float drift = Mathf.Clamp01((slide - 0.06f) / 0.4f) * Mathf.Clamp01(speed / 12f);
+        float drift = Mathf.Clamp01((slide - 0.05f) / 0.35f) * Mathf.Clamp01(speed / 12f);
         float carve = Mathf.Abs(steer) * Mathf.Clamp01((speed - 7f) / 14f) * 0.3f;
         float deep = deepSnow * Mathf.Clamp01(speed / 9f) * 0.75f;
         float brake = braking * Mathf.Clamp01(speed / 9f) * 0.7f;
@@ -17,7 +17,20 @@ public static class SkierSprayMath
     public static Vector3 Sideways(Vector3 velocity, Vector3 skiDirection, Vector3 right, float steer)
     {
         Vector3 slip = velocity - skiDirection * Vector3.Dot(velocity, skiDirection);
-        Vector3 outside = right * -steer;
-        return slip * 0.6f + outside * 3.2f;
+        return slip * 0.6f + right * (-steer * 3.2f);
+    }
+
+    /// <summary>
+    /// Speed of one bit of snow leaving the edge. All snow leaves in one thin fan: low snow is fast
+    /// and flies far, high snow is slower. That is what makes it look like a sheet, not a cloud.
+    /// </summary>
+    /// <param name="rise">0..1, place in the fan from flat to steep.</param>
+    public static Vector3 Launch(Vector3 sideways, Vector3 up, float speed, float amount, float power, float rise)
+    {
+        float width = sideways.magnitude;
+        Vector3 direction = width > 0.01f ? sideways * (1f / width) : up;
+        float angle = 0.22f + 0.98f * rise;
+        float launch = power * (1.6f + Mathf.Min(width, 9f) * 0.55f + speed * 0.10f) * (0.45f + 0.65f * amount) * (1.2f - 0.45f * rise);
+        return direction * (Mathf.Cos(angle) * launch) + up * (Mathf.Sin(angle) * launch);
     }
 }

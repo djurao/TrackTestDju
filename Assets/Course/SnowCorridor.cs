@@ -88,6 +88,23 @@ public class SnowCorridor : MonoBehaviour
             Refresh(false);
     }
 
+    /// <summary>All gates from start to finish, ordered along the track.</summary>
+    public List<RaceGate> GatesInOrder()
+    {
+        List<RaceGate> gates = new List<RaceGate>();
+        foreach (RaceGate gate in GetComponentsInChildren<RaceGate>())
+            if (gate.leftFlag != null && gate.rightFlag != null)
+                gates.Add(gate);
+        if (track == null || !LoadTrack())
+            return gates;
+
+        Dictionary<RaceGate, float> along = new Dictionary<RaceGate, float>();
+        foreach (RaceGate gate in gates)
+            along[gate] = SnowCorridorMath.ToTrackUV(vertices, triangles, uvs, (gate.leftFlag.position + gate.rightFlag.position) * 0.5f).y;
+        gates.Sort((a, b) => along[a].CompareTo(along[b]));
+        return gates;
+    }
+
     void Refresh(bool force)
     {
         if (track == null)

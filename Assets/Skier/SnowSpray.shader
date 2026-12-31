@@ -4,10 +4,10 @@ Shader "Skiing/Snow Spray (Mobile)"
 {
     Properties
     {
-        [NoScaleOffset] _BaseMap ("Puff (RG shape, A density)", 2D) = "white" {}
+        [NoScaleOffset] _BaseMap ("Puffs (2 x 2, R light, A density)", 2D) = "white" {}
         _BaseColor ("Lit Snow", Color) = (1, 1, 1, 1)
         _ShadeColor ("Shaded Snow", Color) = (0.30, 0.43, 0.64, 1)
-        _Brightness ("Brightness", Range(0, 2)) = 0.5
+        _Brightness ("Brightness", Range(0, 2)) = 0.55
         _NearFade ("Fade Near Camera (m)", Range(0.1, 6)) = 2
     }
 
