@@ -59,6 +59,24 @@ public static class SnowCorridorMath
         return result;
     }
 
+    /// <summary>Left (x) and right (y) border at one place along the track.</summary>
+    public static Vector2 Sample(Vector2[] table, float minV, float maxV, float v)
+    {
+        float at = Mathf.Clamp01((v - minV) / (maxV - minV)) * (table.Length - 1);
+        int index = Mathf.Min((int)at, table.Length - 2);
+        float t = at - index;
+        return table[index] * (1f - t) + table[index + 1] * t;
+    }
+
+    /// <summary>0 between the borders, 1 outside, with the shader's soft edge.</summary>
+    public static float DeepSnow(float u, Vector2 border, float softness)
+    {
+        float middle = (border.x + border.y) * 0.5f;
+        float outside = (Mathf.Abs(u - middle) - (border.y - border.x) * 0.5f) * 2f;
+        float t = Mathf.Clamp01((outside + softness) / Mathf.Max(2f * softness, 0.0001f));
+        return t * t * (3f - 2f * t);
+    }
+
     public static bool TryGetHeight(Vector3[] vertices, int[] triangles, Vector3 point, out float height)
     {
         int triangle;

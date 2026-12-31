@@ -33,11 +33,38 @@ public class SnowCorridor : MonoBehaviour
     Vector2[] uvs;
     int[] triangles;
     Texture2D edges;
+    Vector2[] edgeTable;
+    float edgeMinV, edgeMaxV;
+    Material snowMaterial;
 
     void OnEnable()
     {
         previousFlags.Clear();
         Refresh(true);
+    }
+
+    /// <summary>
+    /// How deep the snow is where a ray hit it: 0 on race snow, 1 in deep snow.
+    /// Uses the same border as the snow shader, without its small wobble.
+    /// </summary>
+    public float GetDeepSnow(RaycastHit hit)
+    {
+        // Slopes next to the track are always deep snow.
+        if (track == null || !hit.collider.transform.IsChildOf(track))
+            return 1f;
+        if (snowMaterial == null)
+        {
+            Renderer trackRenderer = track.GetComponentInChildren<Renderer>();
+            if (trackRenderer != null)
+                snowMaterial = trackRenderer.sharedMaterial;
+        }
+        float raceWidth = snowMaterial != null ? snowMaterial.GetFloat("_RaceWidth") : 0.6f;
+        float softness = snowMaterial != null ? snowMaterial.GetFloat("_EdgeSoftness") : 0.05f;
+        Vector2 uv = hit.textureCoord;
+        Vector2 border = new Vector2(0.5f - raceWidth * 0.5f, 0.5f + raceWidth * 0.5f);
+        if (edgeTable != null)
+            border = SnowCorridorMath.Sample(edgeTable, edgeMinV, edgeMaxV, uv.y);
+        return SnowCorridorMath.DeepSnow(uv.x, border, softness);
     }
 
     void OnDisable()
@@ -50,6 +77,8 @@ public class SnowCorridor : MonoBehaviour
             else DestroyImmediate(edges);
         }
         edges = null;
+        edgeTable = null;
+        snowMaterial = null;
         mesh = null;
     }
 
@@ -83,12 +112,16 @@ public class SnowCorridor : MonoBehaviour
 
         if (flags.Count == 0 || !LoadTrack())
         {
+            edgeTable = null;
             Shader.SetGlobalVector(ParamsId, Vector4.zero);
             return;
         }
 
         float minV, maxV;
         Vector2[] result = SnowCorridorMath.Build(vertices, triangles, uvs, flags, distanceFromFlags, Samples, out minV, out maxV);
+        edgeTable = result;
+        edgeMinV = minV;
+        edgeMaxV = maxV;
         Upload(result, minV, maxV);
     }
 
