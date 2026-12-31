@@ -127,15 +127,15 @@ Material:
     - _DriftStrength: 1.5
     - _DstBlend: 0
     - _DstBlendAlpha: 0
-    - _EdgeSoftness: 0.035
-    - _EdgeWobble: 0.06
+    - _EdgeSoftness: 0.073
+    - _EdgeWobble: 0.097
     - _EnvironmentReflections: 1
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
     - _GroomAcross: 48
     - _GroomAlong: 26
-    - _GroomStrength: 0.22
+    - _GroomStrength: 0
     - _IceAmount: 0.32
     - _IceGloss: 0.8
     - _IceSteep: 0.3
@@ -144,10 +144,10 @@ Material:
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _PowderAmount: 0
-    - _RaceGrain: 0.06
-    - _RaceSheen: 0.28
     - _QueueOffset: 0
-    - _RaceWidth: 0.6
+    - _RaceGrain: 0.762
+    - _RaceSheen: 0
+    - _RaceWidth: 0.391
     - _ReceiveFog: 1
     - _ReceiveShadows: 1
     - _ScreenSpaceReflections: 1
