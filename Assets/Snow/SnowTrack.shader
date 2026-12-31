@@ -11,15 +11,23 @@ Shader "Skiing/Snow Track (Mobile)"
         [NoScaleOffset] _MaskMap ("Mask (R ice, G powder, B tint)", 2D) = "gray" {}
 
         [Header(Colors)]
-        _SnowColor ("Snow", Color) = (0.93, 0.95, 0.98, 1)
+        _SnowColor ("Deep Snow", Color) = (0.95, 0.96, 0.98, 1)
+        _RaceColor ("Race Snow", Color) = (0.85, 0.885, 0.93, 1)
         _ShadeColor ("Shade Tint", Color) = (0.80, 0.89, 1.0, 1)
-        _IceColor ("Ice", Color) = (0.83, 0.90, 0.95, 1)
+        _IceColor ("Ice", Color) = (0.75, 0.83, 0.91, 1)
 
-        [Header(Powder)]
-        _DetailSize ("Tile Size (m)", Range(0.5, 10)) = 3
-        _DetailStrength ("Bump Strength", Range(0, 2)) = 0.7
-        _PowderAmount ("Loose Powder On Piste", Range(0, 1)) = 0.35
-        _EdgePowder ("Powder At Edges", Range(0, 1)) = 0.8
+        [Header(Zones)]
+        _RaceWidth ("Race Snow Width", Range(0, 1)) = 0.6
+        _EdgeSoftness ("Border Softness", Range(0.01, 0.3)) = 0.035
+        _EdgeWobble ("Border Wobble", Range(0, 0.5)) = 0.06
+        _BankStrength ("Snowbank Height", Range(0, 2)) = 0.9
+
+        [Header(Deep Snow)]
+        _DriftSize ("Drift Tile Size (m)", Range(5, 80)) = 30
+        _DriftStrength ("Drift Strength", Range(0, 2)) = 1.5
+        _DetailSize ("Grain Tile Size (m)", Range(0.5, 10)) = 3
+        _DetailStrength ("Grain Strength", Range(0, 2)) = 0.7
+        _PowderAmount ("Loose Powder On Race Snow", Range(0, 1)) = 0
 
         [Header(Groomed Lines)]
         _GroomAcross ("Tiles Across Piste", Float) = 48
@@ -28,12 +36,13 @@ Shader "Skiing/Snow Track (Mobile)"
 
         [Header(Ice)]
         _MaskSize ("Patch Tile Size (m)", Range(20, 400)) = 130
-        _IceAmount ("Ice Amount", Range(0, 1)) = 0.3
+        _IceAmount ("Ice Amount", Range(0, 1)) = 0.22
         _IceSteep ("Extra Ice On Steeps", Range(0, 1)) = 0.3
         _IceGloss ("Ice Gloss", Range(0, 2)) = 0.8
 
         [Header(Light)]
-        _Wrap ("Light Softness", Range(0, 1)) = 0.3
+        _SunStrength ("Sun Strength", Range(0, 2)) = 0.5
+        _Wrap ("Light Softness", Range(0, 1)) = 0.12
         [Toggle(_SPARKLE)] _Sparkle ("Sparkle", Float) = 1
         _SparkleStrength ("Sparkle Strength", Range(0, 8)) = 3
         _SparkleDistance ("Sparkle Distance (m)", Range(2, 80)) = 25

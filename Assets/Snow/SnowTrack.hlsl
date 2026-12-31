@@ -6,15 +6,22 @@
 // Same layout in every pass keeps the shader SRP Batcher compatible.
 CBUFFER_START(UnityPerMaterial)
     half4 _SnowColor;
+    half4 _RaceColor;
     half4 _ShadeColor;
     half4 _IceColor;
     float _DetailSize;
     float _GroomAcross;
     float _GroomAlong;
     float _MaskSize;
+    float _DriftSize;
     half _DetailStrength;
     half _PowderAmount;
-    half _EdgePowder;
+    half _RaceWidth;
+    half _EdgeSoftness;
+    half _EdgeWobble;
+    half _BankStrength;
+    half _DriftStrength;
+    half _SunStrength;
     half _GroomStrength;
     half _IceAmount;
     half _IceSteep;
@@ -90,10 +97,14 @@ half4 SnowFragment(Varyings input) : SV_Target
     half3 groom = SAMPLE_TEXTURE2D(_GroomMap, sampler_GroomMap, groomUV).rgb;
     half3 mask = SAMPLE_TEXTURE2D(_MaskMap, sampler_MaskMap, input.positionWS.xz / _MaskSize).rgb;
 
-    // Where each kind of snow goes.
-    half edge = half(abs(input.uv.x * 2.0 - 1.0));
-    half powderBias = _PowderAmount + _EdgePowder * smoothstep(half(0.6), half(1.0), edge);
-    half powder = smoothstep(half(0.85), half(1.15), mask.g + powderBias + (detail.a - half(0.5)) * half(0.3));
+    half3 drift = SAMPLE_TEXTURE2D(_DetailMap, sampler_DetailMap, input.positionWS.xz / _DriftSize).rga;
+
+    // Where each kind of snow goes: race snow in the middle, deep snow on both sides.
+    half across = half(input.uv.x * 2.0 - 1.0);
+    half border = abs(across) + (mask.g - half(0.5)) * _EdgeWobble + (detail.a - half(0.5)) * half(0.03);
+    half deep = smoothstep(_RaceWidth - _EdgeSoftness, _RaceWidth + _EdgeSoftness, border);
+    half loose = smoothstep(half(0.85), half(1.15), mask.g + _PowderAmount + (detail.a - half(0.5)) * half(0.3));
+    half powder = max(deep, loose);
     half steep = smoothstep(half(0.05), half(0.16), half(1.0) - baseNormal.y);
     half ice = smoothstep(half(0.9), half(1.35), mask.r + _IceAmount + _IceSteep * steep + (groom.b - half(0.5)) * half(0.25)) * (half(1.0) - powder);
     half groomed = (half(1.0) - powder) * (half(1.0) - half(0.6) * ice);
@@ -101,17 +112,22 @@ half4 SnowFragment(Varyings input) : SV_Target
     // Surface bumps: slopes are added to the smooth mesh normal.
     half2 detailSlope = (detail.rg * half(2.0) - half(1.0)) * _DetailStrength * lerp(half(0.35), half(1.0), powder) * (half(1.0) - half(0.7) * ice);
     half2 groomSlope = (groom.rg * half(2.0) - half(1.0)) * _GroomStrength * groomed;
+    detailSlope += (drift.rg * half(2.0) - half(1.0)) * (_DriftStrength * deep);
+    // The snow rises where race snow meets deep snow.
+    half bank = half(4.0) * deep * (half(1.0) - deep) * _BankStrength * half(0.5);
+    groomSlope.x -= (across > half(0.0) ? bank : -bank);
     half3 normal = normalize(baseNormal
         + half3(detailSlope.x, 0.0, detailSlope.y)
         + tangent * groomSlope.x + bitangent * groomSlope.y);
 
     half height = lerp(detail.a, groom.b, groomed);
-    half occlusion = lerp(half(1.0), half(0.8) + half(0.2) * height, half(1.0) - ice);
-    half3 albedo = lerp(_SnowColor.rgb, _IceColor.rgb, ice * half(0.8)) * (half(0.94) + half(0.08) * mask.b);
+    half occlusion = lerp(half(1.0), half(0.8) + half(0.2) * height, half(1.0) - ice) * lerp(half(1.0), half(0.72) + half(0.35) * drift.b, deep);
+    half3 albedo = lerp(lerp(_RaceColor.rgb, _SnowColor.rgb, powder), _IceColor.rgb, ice * half(0.8)) * (half(0.94) + half(0.08) * mask.b);
 
     // Light.
     float4 shadowCoord = TransformWorldToShadowCoord(input.positionWS, false);
     Light light = GetMainLight(shadowCoord, true, false);
+    light.color *= _SunStrength;
     half shadow = lerp(light.shadowAttenuation, half(1.0), GetMainLightShadowFade(input.positionWS)) * light.distanceAttenuation;
     half wrapped = saturate((dot(normal, light.direction) + _Wrap) / (half(1.0) + _Wrap));
     half lit = wrapped * shadow;
@@ -121,9 +137,9 @@ half4 SnowFragment(Varyings input) : SV_Target
     // Broad sheen on snow, tight highlight and sky reflection on ice.
     half3 halfDir = half3(SafeNormalize(float3(light.direction) + float3(viewDir)));
     half nh = saturate(dot(normal, halfDir));
-    half gloss = lerp(half(0.06), _IceGloss, ice);
+    half gloss = lerp(lerp(half(0.16), half(0.04), powder), _IceGloss, ice);
     half fresnel = Pow4(half(1.0) - saturate(dot(normal, viewDir)));
-    color += light.color * (shadow * gloss * pow(max(nh, half(0.001)), lerp(half(12.0), half(120.0), ice)));
+    color += light.color * (shadow * gloss * pow(max(nh, half(0.001)), lerp(lerp(half(28.0), half(10.0), powder), half(120.0), ice)));
     color += ambient * (fresnel * ice * _IceGloss * half(0.6));
 
 #if defined(_SPARKLE)
