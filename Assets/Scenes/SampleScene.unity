@@ -7896,6 +7896,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1970000001}
   - component: {fileID: 1970000002}
+  - component: {fileID: 1970000003}
   m_Layer: 0
   m_Name: Skier
   m_TagString: Player
@@ -8826,6 +8827,23 @@ Transform:
   - {fileID: 1980000101}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1970000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1970000000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 864666ee0c6a5ea49cb819e25bce67a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  material: {fileID: 2100000, guid: 9dbb5789fd9050f2a6ee3ea894660c37, type: 2}
+  amount: 1
+  power: 1
+  clumps: 230
+  powder: 58
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
