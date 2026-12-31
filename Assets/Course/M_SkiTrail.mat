@@ -29,10 +29,10 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Contrast: 1
+    - _Contrast: 1.21
     - _FadeDistance: 220
-    - _Relief: 0.8
-    - _Strength: 1
+    - _Relief: 0.92
+    - _Strength: 0.15
     m_Colors:
     - _TrackColor: {r: 0.86, g: 0.94, b: 1, a: 1}
   m_BuildTextureStacks: []
