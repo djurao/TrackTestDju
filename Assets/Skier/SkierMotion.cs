@@ -10,6 +10,13 @@ public struct SnowContact
     public float deepSnow; // 0 = race snow, 1 = deep snow
 }
 
+/// <summary>Something solid in the way, such as a safety net or a tree.</summary>
+public struct Obstacle
+{
+    public bool found;
+    public Vector3 normal; // points back at the skier
+}
+
 /// <summary>Everything that decides how the skiing feels. Shown on the SkierController component.</summary>
 [Serializable]
 public class SkierSettings
@@ -48,6 +55,14 @@ public class SkierSettings
     public float grip = 17f;
     [Tooltip("Speed lost while the skis slide sideways, in m/s2.")]
     public float slideFriction = 7f;
+
+    [Header("Crashing")]
+    [Range(0f, 1f)]
+    [Tooltip("How much nets and trees throw you back.")]
+    public float bounce = 0.25f;
+    [Range(0f, 1f)]
+    [Tooltip("Speed lost when you hit something head on.")]
+    public float crashLoss = 0.7f;
 }
 
 /// <summary>Moves a skier over snow. Knows nothing about keys, models or colliders.</summary>
@@ -65,10 +80,14 @@ public class SkierMotion
     public bool grounded;
 
     readonly Func<Vector3, SnowContact> findSnow;
+    readonly Func<Vector3, Vector3, Obstacle> findObstacle;
 
-    public SkierMotion(Func<Vector3, SnowContact> findSnow)
+    /// <param name="findSnow">Snow below a point.</param>
+    /// <param name="findObstacle">First solid thing between two points. May be null.</param>
+    public SkierMotion(Func<Vector3, SnowContact> findSnow, Func<Vector3, Vector3, Obstacle> findObstacle = null)
     {
         this.findSnow = findSnow;
+        this.findObstacle = findObstacle;
     }
 
     public float Speed
@@ -113,6 +132,8 @@ public class SkierMotion
         else
             velocity.y -= s.gravity * dt;
 
+        HitObstacles(dt, s);
+
         Vector3 next = position + velocity * dt;
         SnowContact snow = findSnow(next);
         if (!snow.found)
@@ -137,6 +158,27 @@ public class SkierMotion
         }
         position = next;
         deepSnow = Mathf.Lerp(deepSnow, grounded ? snow.deepSnow : 0f, 1f - Mathf.Exp(-10f * dt));
+    }
+
+    void HitObstacles(float dt, SkierSettings s)
+    {
+        if (findObstacle == null || Speed < 0.05f)
+            return;
+        // Twice, so a corner between two nets holds as well.
+        for (int i = 0; i < 2; i++)
+        {
+            Obstacle hit = findObstacle(position, position + velocity * dt);
+            if (!hit.found)
+                return;
+            Vector3 away = hit.normal;
+            away.y = 0f;
+            away = away.normalized;
+            float into = -Vector3.Dot(velocity, away);
+            if (into <= 0f)
+                return;
+            float headOn = into / Mathf.Max(Speed, 0.01f);
+            velocity = (velocity + away * (into * (1f + s.bounce))) * (1f - s.crashLoss * headOn);
+        }
     }
 
     void Ski(float dt, float tuck, float brake, SkierSettings s)

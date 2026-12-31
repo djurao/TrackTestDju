@@ -12,8 +12,12 @@ public class SkierController : MonoBehaviour
     public SnowCorridor snow;
     [Tooltip("Upper body, lowered in a tuck.")]
     public Transform body;
-    [Tooltip("Skis and legs.")]
-    public Transform legs;
+    [Tooltip("Ski with boot. Each one follows the snow on its own.")]
+    public Transform leftSki;
+    public Transform rightSki;
+    [Tooltip("Leg, stretched from boot to hip.")]
+    public Transform leftLeg;
+    public Transform rightLeg;
 
     public SkierSettings settings = new SkierSettings();
 
@@ -25,6 +29,17 @@ public class SkierController : MonoBehaviour
     const float MaxStep = 0.02f;
     const float RayHeight = 30f;
 
+    // Things to crash into use the built-in Ignore Raycast layer, so rays looking for snow never hit them.
+    const int ObstacleLayers = 1 << 2;
+    const float SkierRadius = 0.45f;
+
+    // Measures of the skier model, in metres.
+    const float Stance = 0.17f;
+    const float SkiHalfWidth = 0.05f;
+    const float BootTop = 0.30f;
+    const float LegLength = 0.60f;
+    const float HipWidth = 0.09f;
+
     SkierMotion motion;
     Vector3 startPosition;
     float startHeading;
@@ -32,7 +47,7 @@ public class SkierController : MonoBehaviour
     float crouch;
     float lean;
     Vector3 bodyRest;
-    Vector3 legsScale = Vector3.one;
+    float leftHeight, rightHeight;
 
     public Vector3 Velocity
     {
@@ -46,11 +61,10 @@ public class SkierController : MonoBehaviour
 
     void Start()
     {
-        motion = new SkierMotion(FindSnow);
+        motion = new SkierMotion(FindSnow, FindObstacle);
         startPosition = transform.position;
         startHeading = transform.eulerAngles.y;
         if (body != null) bodyRest = body.localPosition;
-        if (legs != null) legsScale = legs.localScale;
         Restart();
     }
 
@@ -58,7 +72,7 @@ public class SkierController : MonoBehaviour
     {
         motion.Place(startPosition, startHeading);
         smoothNormal = motion.normal;
-        crouch = lean = 0f;
+        crouch = lean = leftHeight = rightHeight = 0f;
         Pose(1f);
     }
 
@@ -102,18 +116,74 @@ public class SkierController : MonoBehaviour
         float targetLean = -motion.steer * Mathf.Clamp01(motion.Speed / 16f) * 38f;
         lean = Mathf.Lerp(lean, targetLean, blend);
 
-        // Skis sink a little in deep snow.
-        transform.position = motion.position - smoothNormal * (0.12f * motion.deepSnow);
-        transform.rotation = Quaternion.LookRotation(forward, smoothNormal) * Quaternion.Euler(0f, 0f, lean);
+        transform.position = motion.position;
+        transform.rotation = Quaternion.LookRotation(forward, smoothNormal);
 
-        if (legs != null)
-            legs.localScale = new Vector3(legsScale.x, legsScale.y * (1f - 0.32f * crouch), legsScale.z);
+        // The body swings over the skis like a pendulum; the upper body stays more upright.
+        Quaternion tilt = Quaternion.Euler(0f, 0f, lean);
         if (body != null)
         {
-            body.localPosition = bodyRest + new Vector3(0f, -0.29f * crouch, -0.10f * crouch);
-            // The upper body stays more upright than the legs.
-            body.localRotation = Quaternion.Euler(48f * crouch, 0f, -lean * 0.45f);
+            body.localPosition = tilt * (bodyRest + new Vector3(0f, -0.29f * crouch, -0.10f * crouch));
+            body.localRotation = tilt * Quaternion.Euler(48f * crouch, 0f, -lean * 0.45f);
         }
+
+        PoseSki(leftSki, leftLeg, -1f, ref leftHeight, blend);
+        PoseSki(rightSki, rightLeg, 1f, ref rightHeight, blend);
+    }
+
+    void PoseSki(Transform ski, Transform leg, float side, ref float height, float blend)
+    {
+        if (ski == null)
+            return;
+
+        // The inside ski moves ahead a little in a turn, like in real skiing.
+        float ahead = side * lean / 38f * 0.12f;
+        float x = side * Stance;
+
+        // Highest snow under tip, boot and tail, measured from the skier's own plane.
+        float wanted = 0f;
+        if (motion.grounded)
+        {
+            wanted = -0.3f;
+            for (int i = 0; i < 3; i++)
+            {
+                Vector3 local = new Vector3(x, 0f, ahead + (i == 0 ? 0.95f : i == 1 ? 0.05f : -0.75f));
+                SnowContact below = FindSnow(transform.TransformPoint(local));
+                if (below.found)
+                    wanted = Mathf.Max(wanted, transform.InverseTransformPoint(below.point).y);
+            }
+        }
+        // Rise at once so the ski never dips in, settle back softly.
+        height = wanted > height ? wanted : Mathf.Lerp(height, wanted, blend);
+
+        // Tilted on its edge, the ski rests on that edge.
+        float edge = lean * 0.9f;
+        float edgeLift = Mathf.Abs(Mathf.Sin(edge * Mathf.Deg2Rad)) * SkiHalfWidth;
+        ski.localPosition = new Vector3(x, height + edgeLift + 0.01f, ahead);
+        ski.localRotation = Quaternion.Euler(0f, 0f, edge);
+
+        if (leg == null || body == null)
+            return;
+        Vector3 boot = ski.localPosition + ski.localRotation * new Vector3(0f, BootTop, 0.03f);
+        Vector3 hip = body.localPosition + body.localRotation * new Vector3(side * HipWidth, 0f, 0f);
+        Vector3 along = hip - boot;
+        leg.localPosition = boot;
+        // The leg model stands along its own Y axis with the knee towards Z.
+        leg.localRotation = Quaternion.LookRotation(Vector3.ProjectOnPlane(Vector3.forward, along.normalized), along);
+        leg.localScale = new Vector3(1f, along.magnitude / LegLength, 1f);
+    }
+
+    Obstacle FindObstacle(Vector3 from, Vector3 to)
+    {
+        Obstacle obstacle = new Obstacle();
+        Vector3 move = to - from;
+        RaycastHit hit;
+        if (Physics.Raycast(from + Vector3.up * 0.7f, move.normalized, out hit, move.magnitude + SkierRadius, ObstacleLayers, QueryTriggerInteraction.Ignore))
+        {
+            obstacle.found = true;
+            obstacle.normal = hit.normal;
+        }
+        return obstacle;
     }
 
     SnowContact FindSnow(Vector3 at)
