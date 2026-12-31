@@ -10,6 +10,8 @@ Shader "Skiing/Snow Track (Mobile)"
         [NoScaleOffset] _GroomMap ("Groomed (RG slope, B height)", 2D) = "gray" {}
         [NoScaleOffset] _MaskMap ("Mask (R ice, G powder, B tint)", 2D) = "gray" {}
 
+        [NoScaleOffset] _WindMap ("Wind Erosion (RG slope, B height)", 2D) = "gray" {}
+
         [Header(Colors)]
         _SnowColor ("Deep Snow", Color) = (0.95, 0.96, 0.98, 1)
         _RaceColor ("Race Snow", Color) = (0.85, 0.885, 0.93, 1)
@@ -28,6 +30,15 @@ Shader "Skiing/Snow Track (Mobile)"
         _DetailSize ("Grain Tile Size (m)", Range(0.5, 10)) = 3
         _DetailStrength ("Grain Strength", Range(0, 2)) = 0.7
         _PowderAmount ("Loose Powder On Race Snow", Range(0, 1)) = 0
+
+        [Header(Wind Erosion On Deep Snow)]
+        _WindAmount ("Wind Coverage", Range(0, 1)) = 0.5
+        _WindStrength ("Wind Relief", Range(0, 2)) = 0.9
+        _WindAngle ("Wind Direction", Range(0, 360)) = 30
+        _WindSize ("Wind Tile Size (m)", Range(4, 60)) = 22
+        _WindBend ("Pattern Bend (m)", Range(0, 12)) = 1.3
+        _WindPatchSoftness ("Patch Softness", Range(0.02, 0.5)) = 0.1
+        _WindCrust ("Crust Color And Sheen", Range(0, 1)) = 0.7
 
         [Header(Race Snow)]
         _GroomAcross ("Tiles Across Piste", Float) = 48
