@@ -1,0 +1,212 @@
+#ifndef SNOW_TRACK_INCLUDED
+#define SNOW_TRACK_INCLUDED
+
+#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
+
+// Same layout in every pass keeps the shader SRP Batcher compatible.
+CBUFFER_START(UnityPerMaterial)
+    half4 _SnowColor;
+    half4 _ShadeColor;
+    half4 _IceColor;
+    float _DetailSize;
+    float _GroomAcross;
+    float _GroomAlong;
+    float _MaskSize;
+    half _DetailStrength;
+    half _PowderAmount;
+    half _EdgePowder;
+    half _GroomStrength;
+    half _IceAmount;
+    half _IceSteep;
+    half _IceGloss;
+    half _Wrap;
+    half _Sparkle;
+    half _SparkleStrength;
+    float _SparkleDistance;
+CBUFFER_END
+
+struct Attributes
+{
+    float4 positionOS : POSITION;
+    float3 normalOS   : NORMAL;
+    float4 tangentOS  : TANGENT;
+    float2 uv         : TEXCOORD0;
+    UNITY_VERTEX_INPUT_INSTANCE_ID
+};
+
+// ---------------------------------------------------------------- Forward
+#if defined(SNOW_FORWARD)
+
+#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
+#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DistanceFog.hlsl"
+
+TEXTURE2D(_DetailMap); SAMPLER(sampler_DetailMap);
+TEXTURE2D(_GroomMap);  SAMPLER(sampler_GroomMap);
+TEXTURE2D(_MaskMap);   SAMPLER(sampler_MaskMap);
+
+struct Varyings
+{
+    float4 positionCS : SV_POSITION;
+    float3 positionWS : TEXCOORD0;
+    float2 uv         : TEXCOORD1;
+    half3 normalWS    : TEXCOORD2;
+    half4 tangentWS   : TEXCOORD3; // w: bitangent sign
+    UNITY_VERTEX_INPUT_INSTANCE_ID
+    UNITY_VERTEX_OUTPUT_STEREO
+};
+
+Varyings SnowVertex(Attributes input)
+{
+    Varyings output = (Varyings)0;
+    UNITY_SETUP_INSTANCE_ID(input);
+    UNITY_TRANSFER_INSTANCE_ID(input, output);
+    UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(output);
+
+    output.positionWS = TransformObjectToWorld(input.positionOS.xyz);
+    output.positionCS = TransformWorldToHClip(output.positionWS);
+    output.normalWS = half3(TransformObjectToWorldNormal(input.normalOS));
+    output.tangentWS = half4(TransformObjectToWorldDir(input.tangentOS.xyz),
+                             input.tangentOS.w * GetOddNegativeScale());
+    output.uv = input.uv;
+    return output;
+}
+
+half4 SnowFragment(Varyings input) : SV_Target
+{
+    UNITY_SETUP_INSTANCE_ID(input);
+    UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(input);
+
+    half3 baseNormal = normalize(input.normalWS);
+    half3 tangent = normalize(input.tangentWS.xyz);
+    half3 bitangent = cross(baseNormal, tangent) * input.tangentWS.w;
+    float3 toCamera = GetCameraPositionWS() - input.positionWS;
+    float cameraDistance = length(toCamera);
+    half3 viewDir = half3(toCamera / max(cameraDistance, 0.001));
+
+    // Coordinates stay in full precision: half would visibly swim on a run this long.
+    float2 detailUV = input.positionWS.xz / _DetailSize;
+    float2 groomUV = input.uv * float2(_GroomAcross, _GroomAlong);
+    half4 detail = SAMPLE_TEXTURE2D(_DetailMap, sampler_DetailMap, detailUV);
+    half3 groom = SAMPLE_TEXTURE2D(_GroomMap, sampler_GroomMap, groomUV).rgb;
+    half3 mask = SAMPLE_TEXTURE2D(_MaskMap, sampler_MaskMap, input.positionWS.xz / _MaskSize).rgb;
+
+    // Where each kind of snow goes.
+    half edge = half(abs(input.uv.x * 2.0 - 1.0));
+    half powderBias = _PowderAmount + _EdgePowder * smoothstep(half(0.6), half(1.0), edge);
+    half powder = smoothstep(half(0.85), half(1.15), mask.g + powderBias + (detail.a - half(0.5)) * half(0.3));
+    half steep = smoothstep(half(0.05), half(0.16), half(1.0) - baseNormal.y);
+    half ice = smoothstep(half(0.9), half(1.35), mask.r + _IceAmount + _IceSteep * steep + (groom.b - half(0.5)) * half(0.25)) * (half(1.0) - powder);
+    half groomed = (half(1.0) - powder) * (half(1.0) - half(0.6) * ice);
+
+    // Surface bumps: slopes are added to the smooth mesh normal.
+    half2 detailSlope = (detail.rg * half(2.0) - half(1.0)) * _DetailStrength * lerp(half(0.35), half(1.0), powder) * (half(1.0) - half(0.7) * ice);
+    half2 groomSlope = (groom.rg * half(2.0) - half(1.0)) * _GroomStrength * groomed;
+    half3 normal = normalize(baseNormal
+        + half3(detailSlope.x, 0.0, detailSlope.y)
+        + tangent * groomSlope.x + bitangent * groomSlope.y);
+
+    half height = lerp(detail.a, groom.b, groomed);
+    half occlusion = lerp(half(1.0), half(0.8) + half(0.2) * height, half(1.0) - ice);
+    half3 albedo = lerp(_SnowColor.rgb, _IceColor.rgb, ice * half(0.8)) * (half(0.94) + half(0.08) * mask.b);
+
+    // Light.
+    float4 shadowCoord = TransformWorldToShadowCoord(input.positionWS, false);
+    Light light = GetMainLight(shadowCoord, true, false);
+    half shadow = lerp(light.shadowAttenuation, half(1.0), GetMainLightShadowFade(input.positionWS)) * light.distanceAttenuation;
+    half wrapped = saturate((dot(normal, light.direction) + _Wrap) / (half(1.0) + _Wrap));
+    half lit = wrapped * shadow;
+    half3 ambient = SampleSH(normal) * occlusion;
+    half3 color = albedo * (light.color * lit * lerp(half(1.0), occlusion, half(0.5)) + ambient * lerp(_ShadeColor.rgb, half3(1.0, 1.0, 1.0), lit));
+
+    // Broad sheen on snow, tight highlight and sky reflection on ice.
+    half3 halfDir = half3(SafeNormalize(float3(light.direction) + float3(viewDir)));
+    half nh = saturate(dot(normal, halfDir));
+    half gloss = lerp(half(0.06), _IceGloss, ice);
+    half fresnel = Pow4(half(1.0) - saturate(dot(normal, viewDir)));
+    color += light.color * (shadow * gloss * pow(max(nh, half(0.001)), lerp(half(12.0), half(120.0), ice)));
+    color += ambient * (fresnel * ice * _IceGloss * half(0.6));
+
+#if defined(_SPARKLE)
+    // Two glint layers slide against each other with the view, so crystals flash as you move.
+    float2 glintUV = detailUV * 0.6;
+    half glintA = SAMPLE_TEXTURE2D(_DetailMap, sampler_DetailMap, glintUV + float2(viewDir.xz) * 0.06).b;
+    half glintB = SAMPLE_TEXTURE2D(_DetailMap, sampler_DetailMap, glintUV * 1.37 - float2(viewDir.xz) * 0.11).b;
+    half glint = smoothstep(half(0.1), half(0.4), glintA * glintB);
+    half glintFade = half(saturate(1.0 - cameraDistance / _SparkleDistance));
+    color += light.color * (glint * glintFade * lit * _SparkleStrength * (half(1.0) - half(0.7) * ice));
+#endif
+
+    return half4(BlendDistanceFog(color, input.positionCS), 1.0);
+}
+#endif
+
+// ---------------------------------------------------------------- Shadow caster
+#if defined(SNOW_SHADOW)
+
+#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Shadows.hlsl"
+
+float3 _LightDirection;
+float3 _LightPosition;
+
+struct Varyings
+{
+    float4 positionCS : SV_POSITION;
+};
+
+Varyings ShadowVertex(Attributes input)
+{
+    Varyings output;
+    UNITY_SETUP_INSTANCE_ID(input);
+    float3 positionWS = TransformObjectToWorld(input.positionOS.xyz);
+    float3 normalWS = TransformObjectToWorldNormal(input.normalOS);
+#if defined(_CASTING_PUNCTUAL_LIGHT_SHADOW)
+    float3 lightDirection = normalize(_LightPosition - positionWS);
+#else
+    float3 lightDirection = _LightDirection;
+#endif
+    output.positionCS = ApplyShadowClamping(TransformWorldToHClip(ApplyShadowBias(positionWS, normalWS, lightDirection)));
+    return output;
+}
+
+half4 ShadowFragment(Varyings input) : SV_Target
+{
+    return 0;
+}
+#endif
+
+// ---------------------------------------------------------------- Depth / depth normals
+#if defined(SNOW_DEPTH)
+
+#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/PackNormalsTexture.hlsl"
+
+struct Varyings
+{
+    float4 positionCS : SV_POSITION;
+    half3 normalWS    : TEXCOORD0;
+    UNITY_VERTEX_OUTPUT_STEREO
+};
+
+Varyings DepthVertex(Attributes input)
+{
+    Varyings output = (Varyings)0;
+    UNITY_SETUP_INSTANCE_ID(input);
+    UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(output);
+    // Same steps as SnowVertex, so depth matches exactly.
+    float3 positionWS = TransformObjectToWorld(input.positionOS.xyz);
+    output.positionCS = TransformWorldToHClip(positionWS);
+    output.normalWS = half3(TransformObjectToWorldNormal(input.normalOS));
+    return output;
+}
+
+half DepthFragment(Varyings input) : SV_Target
+{
+    return input.positionCS.z;
+}
+
+half4 DepthNormalsFragment(Varyings input) : SV_Target
+{
+    return half4(PackNormalWSToTexture(normalize(input.normalWS)), 0.0);
+}
+#endif
+
+#endif
