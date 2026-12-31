@@ -49,6 +49,11 @@ struct Attributes
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DistanceFog.hlsl"
 
+// Set by SnowCorridor.cs: where deep snow starts next to the gates (R left, G right, in U).
+// Params: x scale and y offset from V to lookup, z = 1 while a corridor is active.
+TEXTURE2D(_SnowCorridorEdges);
+float4 _SnowCorridorParams;
+
 TEXTURE2D(_DetailMap); SAMPLER(sampler_DetailMap);
 TEXTURE2D(_GroomMap);  SAMPLER(sampler_GroomMap);
 TEXTURE2D(_MaskMap);   SAMPLER(sampler_MaskMap);
@@ -60,6 +65,7 @@ struct Varyings
     float2 uv         : TEXCOORD1;
     half3 normalWS    : TEXCOORD2;
     half4 tangentWS   : TEXCOORD3; // w: bitangent sign
+    float2 corridor   : TEXCOORD4; // race snow: middle and half width, in U
     UNITY_VERTEX_INPUT_INSTANCE_ID
     UNITY_VERTEX_OUTPUT_STEREO
 };
@@ -77,6 +83,14 @@ Varyings SnowVertex(Attributes input)
     output.tangentWS = half4(TransformObjectToWorldDir(input.tangentOS.xyz),
                              input.tangentOS.w * GetOddNegativeScale());
     output.uv = input.uv;
+
+    output.corridor = float2(0.5, _RaceWidth * 0.5);
+    if (_SnowCorridorParams.z > 0.5)
+    {
+        float lookup = input.uv.y * _SnowCorridorParams.x + _SnowCorridorParams.y;
+        float2 edges = SAMPLE_TEXTURE2D_LOD(_SnowCorridorEdges, sampler_LinearClamp, float2(lookup, 0.5), 0).rg;
+        output.corridor = float2(edges.x + edges.y, edges.y - edges.x) * 0.5;
+    }
     return output;
 }
 
@@ -102,8 +116,9 @@ half4 SnowFragment(Varyings input) : SV_Target
     half3 drift = SAMPLE_TEXTURE2D(_DetailMap, sampler_DetailMap, input.positionWS.xz / _DriftSize).rga;
 
     // Where each kind of snow goes: race snow in the middle, deep snow on both sides.
-    half across = half(input.uv.x * 2.0 - 1.0);
-    half border = abs(across) + (mask.g - half(0.5)) * _EdgeWobble + (detail.a - half(0.5)) * half(0.03);
+    // Both are doubled so border settings mean the same as with a plain Race Snow Width.
+    half across = half((input.uv.x - input.corridor.x) * 2.0);
+    half border = _RaceWidth + abs(across) - half(input.corridor.y * 2.0) + (mask.g - half(0.5)) * _EdgeWobble + (detail.a - half(0.5)) * half(0.03);
     half deep = smoothstep(_RaceWidth - _EdgeSoftness, _RaceWidth + _EdgeSoftness, border);
     half loose = smoothstep(half(0.85), half(1.15), mask.g + _PowderAmount + (detail.a - half(0.5)) * half(0.3));
     half powder = max(deep, loose);

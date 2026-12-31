@@ -22,13 +22,18 @@ Material:
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
-    m_TexEnvs: []
+    m_TexEnvs:
+    - _ReliefMap:
+        m_Texture: {fileID: 2800000, guid: 7a0cee1d4722550581289dc7fb356c62, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _FadeDistance: 160
-    - _RimStrength: 0.12
-    - _Strength: 0.75
+    - _Contrast: 1
+    - _FadeDistance: 220
+    - _Relief: 0.8
+    - _Strength: 1
     m_Colors:
-    - _GrooveColor: {r: 0.55, g: 0.66, b: 0.8, a: 1}
+    - _TrackColor: {r: 0.86, g: 0.94, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

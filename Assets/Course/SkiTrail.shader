@@ -1,14 +1,16 @@
-// Carved ski trail, drawn as a thin ribbon just above the snow (URP, mobile).
-// UV.x runs across the ribbon, UV.y holds the strength (0 at faded ends).
-// 2x multiply blend: 0.5 leaves the snow unchanged, so sun and shadows still come from the snow below.
+// Ski trails, drawn as ribbons just above the snow (URP, mobile).
+// UV0: relief atlas. UV1.x: strength, 0 at faded ends. Mesh V falls towards the outside of the turn.
+// 2x multiply blend: 0.5 leaves the snow unchanged, so snow color and shadows show through.
 Shader "Skiing/Ski Trail (Mobile)"
 {
     Properties
     {
-        _GrooveColor ("Groove", Color) = (0.55, 0.66, 0.80, 1)
-        _Strength ("Strength", Range(0, 1)) = 0.75
-        _RimStrength ("Bright Rim", Range(0, 0.5)) = 0.12
-        _FadeDistance ("Fade Distance (m)", Range(10, 400)) = 160
+        [NoScaleOffset] _ReliefMap ("Relief (R along, G across, B brightness)", 2D) = "gray" {}
+        _TrackColor ("Cut Snow Tint", Color) = (0.86, 0.94, 1.0, 1)
+        _Strength ("Strength", Range(0, 1)) = 1
+        _Relief ("Relief", Range(0, 2)) = 0.8
+        _Contrast ("Brightness Contrast", Range(0, 2)) = 1
+        _FadeDistance ("Fade Distance (m)", Range(10, 400)) = 220
     }
 
     SubShader

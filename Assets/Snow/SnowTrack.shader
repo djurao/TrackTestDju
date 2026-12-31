@@ -17,7 +17,7 @@ Shader "Skiing/Snow Track (Mobile)"
         _IceColor ("Ice", Color) = (0.75, 0.83, 0.91, 1)
 
         [Header(Zones)]
-        _RaceWidth ("Race Snow Width", Range(0, 1)) = 0.6
+        _RaceWidth ("Race Snow Width (without gates)", Range(0, 1)) = 0.6
         _EdgeSoftness ("Border Softness", Range(0.01, 0.3)) = 0.035
         _EdgeWobble ("Border Wobble", Range(0, 0.5)) = 0.06
         _BankStrength ("Snowbank Height", Range(0, 2)) = 0.9
