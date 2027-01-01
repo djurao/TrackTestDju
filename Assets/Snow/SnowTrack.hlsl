@@ -153,7 +153,9 @@ half4 SnowFragment(Varyings input) : SV_Target
     float2 windUV = float2(dot(windPosition, input.windDir), dot(windPosition, float2(-input.windDir.y, input.windDir.x))) / _WindSize;
     half3 windMap = SAMPLE_TEXTURE2D(_WindMap, sampler_WindMap, windUV).rgb;
     half windEdge = half(1.0) - _WindAmount;
-    half wind = deep * smoothstep(windEdge - _WindPatchSoftness, windEdge + _WindPatchSoftness, mask.b + (drift.b - half(0.5)) * half(0.35));
+    // Wind never touches race snow: it starts at the middle of the soft border and grows outwards.
+    half windZone = saturate(deep * half(2.0) - half(1.0));
+    half wind = windZone * smoothstep(windEdge - _WindPatchSoftness, windEdge + _WindPatchSoftness, mask.b + (drift.b - half(0.5)) * half(0.35));
     half2 windSlope = windMap.rg * half(2.0) - half(1.0);
     // The same pattern once more, many times larger: long drifts that still show in the distance.
     half3 macroMap = SAMPLE_TEXTURE2D(_WindMap, sampler_WindMap, windUV * (_WindSize / _MacroSize) + 0.37).rgb;
@@ -166,7 +168,7 @@ half4 SnowFragment(Varyings input) : SV_Target
     half2 groomSlope = (groom.rg * half(2.0) - half(1.0)) * _GroomStrength * groomed;
     detailSlope += (drift.rg * half(2.0) - half(1.0)) * (_DriftStrength * deep * (half(1.0) - half(0.7) * wind));
     detailSlope -= windSlope * (_WindStrength * wind);
-    detailSlope -= macroSlope * (_MacroStrength * lerp(half(0.45), half(1.0), deep));
+    detailSlope -= macroSlope * (_MacroStrength * windZone);
     // The snow rises where race snow meets deep snow.
     half bank = half(4.0) * deep * (half(1.0) - deep) * _BankStrength * half(0.5);
     groomSlope.x -= (across > half(0.0) ? bank : -bank);
