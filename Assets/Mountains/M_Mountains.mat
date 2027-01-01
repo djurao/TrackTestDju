@@ -35,11 +35,13 @@ Material:
     m_Floats:
     - _HazeDistance: 5500
     - _HazeStart: 250
-    - _SunStrength: 0.5
+    - _SkyStrength: 1.45
+    - _SunStrength: 0.98
     - _Wrap: 0.12
     m_Colors:
-    - _HazeColor: {r: 0.72, g: 0.81, b: 0.92, a: 1}
+    - _HazeColor: {r: 0.64, g: 0.76, b: 0.9, a: 1}
     - _ShadeColor: {r: 0.8, g: 0.89, b: 1, a: 1}
-    - _Tint: {r: 1, g: 1, b: 1, a: 1}
+    - _SunTint: {r: 0.9, g: 1, b: 1.17, a: 1}
+    - _Tint: {r: 0.97, g: 0.97, b: 0.97, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

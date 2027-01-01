@@ -7,7 +7,9 @@ Shader "Skiing/Mountains (Mobile)"
         [NoScaleOffset] _ReliefMap ("Relief (RG normal XZ, B occlusion)", 2D) = "gray" {}
         _Tint ("Tint", Color) = (1, 1, 1, 1)
         _ShadeColor ("Shade Tint", Color) = (0.80, 0.89, 1.0, 1)
-        _SunStrength ("Sun Strength", Range(0, 2)) = 0.5
+        _SunStrength ("Sun Strength", Range(0, 3)) = 1.2
+        _SunTint ("Sun Tint", Color) = (1, 1, 1, 1)
+        _SkyStrength ("Sky Light In Shade", Range(0, 4)) = 1.5
         _Wrap ("Light Softness", Range(0, 1)) = 0.12
         _HazeColor ("Haze", Color) = (0.72, 0.81, 0.92, 1)
         _HazeStart ("Haze Start (m)", Range(0, 2000)) = 250

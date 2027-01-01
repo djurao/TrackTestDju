@@ -27,6 +27,8 @@ Shader "Skiing/Snow Track (Mobile)"
         [Header(Deep Snow)]
         _DriftSize ("Drift Tile Size (m)", Range(5, 80)) = 30
         _DriftStrength ("Drift Strength", Range(0, 2)) = 1.5
+        _MacroSize ("Long Drift Size (m)", Range(40, 600)) = 210
+        _MacroStrength ("Long Drift Strength", Range(0, 2)) = 0.6
         _DetailSize ("Grain Tile Size (m)", Range(0.5, 10)) = 3
         _DetailStrength ("Grain Strength", Range(0, 2)) = 0.7
         _PowderAmount ("Loose Powder On Race Snow", Range(0, 1)) = 0
@@ -41,6 +43,7 @@ Shader "Skiing/Snow Track (Mobile)"
         _WindCrust ("Crust Color And Sheen", Range(0, 1)) = 0.7
 
         [Header(Race Snow)]
+        [Toggle(_GROOMED)] _Groomed ("Groomed Lines", Float) = 1
         _GroomAcross ("Tiles Across Piste", Float) = 48
         _GroomAlong ("Tiles Per V Unit", Float) = 26
         _GroomStrength ("Line Strength", Range(0, 2)) = 0.22
@@ -54,7 +57,9 @@ Shader "Skiing/Snow Track (Mobile)"
         _IceGloss ("Ice Gloss", Range(0, 2)) = 0.8
 
         [Header(Light)]
-        _SunStrength ("Sun Strength", Range(0, 2)) = 0.5
+        _SunStrength ("Sun Strength", Range(0, 3)) = 1.2
+        _SunTint ("Sun Tint", Color) = (1, 1, 1, 1)
+        _SkyStrength ("Sky Light In Shade", Range(0, 4)) = 1.5
         _Wrap ("Light Softness", Range(0, 1)) = 0.12
         [Toggle(_SPARKLE)] _Sparkle ("Sparkle", Float) = 1
         _SparkleStrength ("Sparkle Strength", Range(0, 8)) = 3
@@ -76,6 +81,7 @@ Shader "Skiing/Snow Track (Mobile)"
             #pragma fragment SnowFragment
 
             #pragma shader_feature_local_fragment _SPARKLE
+            #pragma shader_feature_local_fragment _GROOMED
             #pragma multi_compile _ _MAIN_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS_CASCADE _MAIN_LIGHT_SHADOWS_SCREEN
             #pragma multi_compile_fragment _ _SHADOWS_SOFT _SHADOWS_SOFT_LOW _SHADOWS_SOFT_MEDIUM _SHADOWS_SOFT_HIGH
             #pragma multi_compile_fragment _ _CLUSTER_LIGHT_LOOP

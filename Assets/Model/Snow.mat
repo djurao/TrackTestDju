@@ -126,9 +126,9 @@ Material:
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DetailSize: 3
-    - _DetailStrength: 0.7
+    - _DetailStrength: 1.05
     - _DriftSize: 30
-    - _DriftStrength: 0.37
+    - _DriftStrength: 0.75
     - _DstBlend: 0
     - _DstBlendAlpha: 0
     - _EdgeSoftness: 0.073
@@ -140,51 +140,56 @@ Material:
     - _GroomAcross: 20
     - _GroomAlong: 26
     - _GroomStrength: 0
+    - _Groomed: 0
     - _IceAmount: 0.32
     - _IceGloss: 0.8
     - _IceSteep: 0.3
+    - _MacroSize: 190
+    - _MacroStrength: 0.95
     - _MaskSize: 130
     - _Metallic: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _PowderAmount: 0
     - _QueueOffset: 0
-    - _RaceGrain: 0.18
-    - _RaceSheen: 0
+    - _RaceGrain: 0.5
+    - _RaceSheen: 0.1
     - _RaceWidth: 0.391
     - _ReceiveFog: 1
     - _ReceiveShadows: 1
     - _ScreenSpaceReflections: 1
     - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _SkyStrength: 1.45
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
     - _Sparkle: 1
-    - _SparkleDistance: 25
-    - _SparkleStrength: 3
+    - _SparkleDistance: 45
+    - _SparkleStrength: 4.5
     - _SpecularHighlights: 1
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
-    - _SunStrength: 0.5
+    - _SunStrength: 0.98
     - _Surface: 0
     - _WindAmount: 0.5
     - _WindAngle: 30
     - _WindBend: 0
-    - _WindCrust: 1
-    - _WindPatchSoftness: 0.5
+    - _WindCrust: 0.75
+    - _WindPatchSoftness: 0.25
     - _WindSize: 42
-    - _WindStrength: 0.42
+    - _WindStrength: 0.95
     - _WorkflowMode: 1
-    - _Wrap: 0.12
+    - _Wrap: 0.02
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _IceColor: {r: 0.75, g: 0.83, b: 0.91, a: 1}
-    - _RaceColor: {r: 0.85, g: 0.885, b: 0.93, a: 1}
-    - _ShadeColor: {r: 0.8, g: 0.89, b: 1, a: 1}
-    - _SnowColor: {r: 0.95, g: 0.96, b: 0.98, a: 1}
+    - _IceColor: {r: 0.74, g: 0.86, b: 0.96, a: 1}
+    - _RaceColor: {r: 0.895, g: 0.935, b: 0.98, a: 1}
+    - _ShadeColor: {r: 0.62, g: 0.81, b: 1, a: 1}
+    - _SnowColor: {r: 0.968, g: 0.974, b: 0.984, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _SunTint: {r: 0.9, g: 1, b: 1.17, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

@@ -12,6 +12,8 @@ CBUFFER_START(UnityPerMaterial)
     half4 _Tint;
     half4 _ShadeColor;
     half4 _HazeColor;
+    half4 _SunTint;
+    half _SkyStrength;
     half _SunStrength;
     half _Wrap;
     float _HazeStart;
@@ -65,8 +67,8 @@ half4 MountainFragment(Varyings input) : SV_Target
 
     Light light = GetMainLight();
     half lit = saturate((dot(normal, light.direction) + _Wrap) / (half(1.0) + _Wrap));
-    half3 color = light.color * (_SunStrength * lit * lerp(half(1.0), relief.b, half(0.5)))
-        + SampleSH(normal) * relief.b * lerp(_ShadeColor.rgb, half3(1.0, 1.0, 1.0), lit);
+    half3 color = light.color * _SunTint.rgb * (_SunStrength * lit * lerp(half(1.0), relief.b, half(0.5)))
+        + SampleSH(normal) * (relief.b * _SkyStrength) * lerp(_ShadeColor.rgb, half3(1.0, 1.0, 1.0), lit);
     color = lerp(color * albedo, _HazeColor.rgb, input.haze);
     return half4(BlendDistanceFog(color, input.positionCS), 1.0);
 }

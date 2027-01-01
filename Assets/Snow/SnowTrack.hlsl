@@ -8,6 +8,7 @@ CBUFFER_START(UnityPerMaterial)
     half4 _SnowColor;
     half4 _RaceColor;
     half4 _ShadeColor;
+    half4 _SunTint;
     half4 _IceColor;
     float _DetailSize;
     float _GroomAcross;
@@ -29,6 +30,10 @@ CBUFFER_START(UnityPerMaterial)
     half _WindPatchSoftness;
     half _WindStrength;
     half _WindCrust;
+    float _MacroSize;
+    half _MacroStrength;
+    half _SkyStrength;
+    half _Groomed;
     half _GroomStrength;
     half _RaceGrain;
     half _RaceSheen;
@@ -122,7 +127,11 @@ half4 SnowFragment(Varyings input) : SV_Target
     float2 detailUV = input.positionWS.xz / _DetailSize;
     float2 groomUV = input.uv * float2(_GroomAcross, _GroomAlong);
     half4 detail = SAMPLE_TEXTURE2D(_DetailMap, sampler_DetailMap, detailUV);
+#if defined(_GROOMED)
     half3 groom = SAMPLE_TEXTURE2D(_GroomMap, sampler_GroomMap, groomUV).rgb;
+#else
+    half3 groom = half3(0.5, 0.5, 0.5);
+#endif
     half3 mask = SAMPLE_TEXTURE2D(_MaskMap, sampler_MaskMap, input.positionWS.xz / _MaskSize).rgb;
 
     half3 drift = SAMPLE_TEXTURE2D(_DetailMap, sampler_DetailMap, input.positionWS.xz / _DriftSize).rga;
@@ -146,13 +155,18 @@ half4 SnowFragment(Varyings input) : SV_Target
     half windEdge = half(1.0) - _WindAmount;
     half wind = deep * smoothstep(windEdge - _WindPatchSoftness, windEdge + _WindPatchSoftness, mask.b + (drift.b - half(0.5)) * half(0.35));
     half2 windSlope = windMap.rg * half(2.0) - half(1.0);
+    // The same pattern once more, many times larger: long drifts that still show in the distance.
+    half3 macroMap = SAMPLE_TEXTURE2D(_WindMap, sampler_WindMap, windUV * (_WindSize / _MacroSize) + 0.37).rgb;
+    half2 macroSlope = macroMap.rg * half(2.0) - half(1.0);
     windSlope = windSlope.x * input.windDir + windSlope.y * half2(-input.windDir.y, input.windDir.x);
+    macroSlope = macroSlope.x * input.windDir + macroSlope.y * half2(-input.windDir.y, input.windDir.x);
 
     // Surface bumps: slopes are added to the smooth mesh normal.
     half2 detailSlope = (detail.rg * half(2.0) - half(1.0)) * _DetailStrength * lerp(_RaceGrain, half(1.0) - half(0.75) * wind, powder) * (half(1.0) - half(0.7) * ice);
     half2 groomSlope = (groom.rg * half(2.0) - half(1.0)) * _GroomStrength * groomed;
     detailSlope += (drift.rg * half(2.0) - half(1.0)) * (_DriftStrength * deep * (half(1.0) - half(0.7) * wind));
     detailSlope -= windSlope * (_WindStrength * wind);
+    detailSlope -= macroSlope * (_MacroStrength * lerp(half(0.45), half(1.0), deep));
     // The snow rises where race snow meets deep snow.
     half bank = half(4.0) * deep * (half(1.0) - deep) * _BankStrength * half(0.5);
     groomSlope.x -= (across > half(0.0) ? bank : -bank);
@@ -169,11 +183,11 @@ half4 SnowFragment(Varyings input) : SV_Target
     // Light.
     float4 shadowCoord = TransformWorldToShadowCoord(input.positionWS, false);
     Light light = GetMainLight(shadowCoord, true, false);
-    light.color *= _SunStrength;
+    light.color *= _SunStrength * _SunTint.rgb;
     half shadow = lerp(light.shadowAttenuation, half(1.0), GetMainLightShadowFade(input.positionWS)) * light.distanceAttenuation;
     half wrapped = saturate((dot(normal, light.direction) + _Wrap) / (half(1.0) + _Wrap));
     half lit = wrapped * shadow;
-    half3 ambient = SampleSH(normal) * occlusion;
+    half3 ambient = SampleSH(normal) * (occlusion * _SkyStrength);
     half3 color = albedo * (light.color * lit * lerp(half(1.0), occlusion, half(0.5)) + ambient * lerp(_ShadeColor.rgb, half3(1.0, 1.0, 1.0), lit));
 
     // Broad sheen on snow, tight highlight and sky reflection on ice.
