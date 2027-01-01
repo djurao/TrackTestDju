@@ -8845,11 +8845,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   material: {fileID: 2100000, guid: 9dbb5789fd9050f2a6ee3ea894660c37, type: 2}
+  grainMaterial: {fileID: 2100000, guid: 626d91ee63115bedb5e96dde5ff060a7, type: 2}
+  sheetMaterial: {fileID: 2100000, guid: 80730d5ceca254de81b0be558770343e, type: 2}
   amount: 1
   power: 1
-  grains: 850
-  wisps: 120
-  mist: 20
+  sheet: 1
+  grains: 800
+  puffs: 60
+  mist: 12
 --- !u!114 &1900000003
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -33,4 +33,13 @@ public static class SkierSprayMath
         float launch = power * (1.6f + Mathf.Min(width, 9f) * 0.55f + speed * 0.10f) * (0.45f + 0.65f * amount) * (1.2f - 0.45f * rise);
         return direction * (Mathf.Cos(angle) * launch) + up * (Mathf.Sin(angle) * launch);
     }
+
+    /// <summary>Where thrown snow is after some time, slowed by air and pulled down.</summary>
+    public static Vector3 Fly(Vector3 origin, Vector3 velocity, float time, float gravity, float drag)
+    {
+        float travel = (1f - Mathf.Exp(-drag * time)) / drag;
+        Vector3 at = origin + velocity * travel;
+        at.y -= gravity / drag * (time - travel);
+        return at;
+    }
 }
